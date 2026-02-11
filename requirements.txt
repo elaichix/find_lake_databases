@@ -119,7 +119,7 @@ fastapi==0.95.2
 ffmpeg==1.4
 ffmpeg-python==0.2.0
 ffmpy==0.3.0
-filelock==3.12.0
+filelock==3.20.3
 finta==1.3
 flake8==6.0.0
 Flask==2.3.2
